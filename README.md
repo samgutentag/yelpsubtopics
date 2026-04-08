@@ -54,6 +54,11 @@ had no evaluation layer.
 
 ## Results
 
+> **Note:** These results are from a 5K review sample used to validate the pipeline end-to-end.
+> A full run against all 120K reviews is planned and will update these numbers. The pipeline,
+> evaluation framework, and comparison tooling are all in place and will run identically on the
+> full dataset.
+
 ### Evaluation (5K sample, 0.5 threshold)
 
 | Subtopic | Precision | Recall | F1 |
